@@ -1,0 +1,4 @@
+apiVersion: v2
+name: reflective-agent
+version: 0.4.0
+description: Self-improving agent platform Helm chart scaffold

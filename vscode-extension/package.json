@@ -1,0 +1,10 @@
+{
+  "name": "reflectiveagent-vscode",
+  "displayName": "ReflectiveAgent",
+  "description": "Browse runs, heuristics, graph memory, and benchmarks from VS Code.",
+  "version": "0.1.0",
+  "engines": {"vscode": "^1.90.0"},
+  "activationEvents": ["onCommand:reflectiveAgent.openDashboard"],
+  "contributes": {"commands": [{"command": "reflectiveAgent.openDashboard", "title": "ReflectiveAgent: Open Dashboard"}]},
+  "main": "./extension.js"
+}

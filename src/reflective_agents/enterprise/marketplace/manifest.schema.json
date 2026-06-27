@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReflectiveAgent Marketplace Manifest",
+  "type": "object",
+  "required": ["name", "version", "kind", "entrypoint"],
+  "properties": {
+    "name": {"type": "string"},
+    "version": {"type": "string"},
+    "kind": {"enum": ["domain_pack", "agent", "tool", "memory", "learning_strategy", "evaluator", "reflector"]},
+    "entrypoint": {"type": "string"},
+    "description": {"type": "string"},
+    "author": {"type": "string"},
+    "license": {"type": "string"},
+    "tags": {"type": "array", "items": {"type": "string"}}
+  }
+}
