@@ -165,3 +165,11 @@ GET  /sdks
 GET  /deployment/targets
 GET  /vscode/status
 ```
+
+## Author
+
+**Omolewa Adaramola**
+
+- GitHub: [@omolewa25](https://github.com/omolewa25)
+- LinkedIn: [omolewa-adaramola](https://www.linkedin.com/in/omolewa-adaramola)
+- Email: [adaramolaomolewa25@gmail.com](mailto:adaramolaomolewa25@gmail.com)
